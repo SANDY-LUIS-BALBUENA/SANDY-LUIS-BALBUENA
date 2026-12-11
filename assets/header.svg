@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-label="Hi, I'm Sandy Luis Balbuena, a full-stack Laravel developer">
+  <style>
+    .tok { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 14px; fill: #8b95b5; opacity: 0; animation: rise linear infinite; }
+    @keyframes rise { 0% { transform: translateY(0); opacity: 0 } 15% { opacity: .35 } 85% { opacity: .35 } 100% { transform: translateY(-300px); opacity: 0 } }
+    .cur { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0 } }
+    .wave { animation: wave 2.4s ease-in-out infinite; transform-origin: 70% 70%; transform-box: fill-box; }
+    @keyframes wave { 0%,60%,100% { transform: rotate(0) } 10%,30% { transform: rotate(14deg) } 20% { transform: rotate(-8deg) } 40% { transform: rotate(-4deg) } 50% { transform: rotate(10deg) } }
+    .fade { opacity: 0; animation: fade .9s ease-out forwards; }
+    @keyframes fade { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#171b33"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox" spreadMethod="reflect">
+      <stop offset="0" stop-color="#FF2D20"/><stop offset=".35" stop-color="#FF3E00"/>
+      <stop offset=".7" stop-color="#a78bfa"/><stop offset="1" stop-color="#61DAFB"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1 0;0 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
+      <animateTransform attributeName="patternTransform" type="translate" values="0 0;36 36" dur="6s" repeatCount="indefinite"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+    <clipPath id="card"><rect width="900" height="270" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="900" height="270" fill="url(#bg)"/>
+    <rect width="900" height="270" fill="url(#grid)"/>
+    <circle cx="760" cy="60" r="110" fill="#FF2D20" opacity=".22" filter="url(#blur)">
+      <animate attributeName="cx" values="760;640;760" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="150" cy="240" r="120" fill="#61DAFB" opacity=".14" filter="url(#blur)">
+      <animate attributeName="cx" values="150;300;150" dur="17s" repeatCount="indefinite"/>
+    </circle>
+    <text class="tok" x="40" y="280" style="animation-duration:9s;animation-delay:-0.0s">&lt;?php</text><text class="tok" x="113" y="280" style="animation-duration:10s;animation-delay:-1.7s">fn() =&gt;</text><text class="tok" x="186" y="280" style="animation-duration:11s;animation-delay:-3.4s">{ }</text><text class="tok" x="259" y="280" style="animation-duration:12s;animation-delay:-5.1s">&lt;/&gt;</text><text class="tok" x="332" y="280" style="animation-duration:13s;animation-delay:-6.8s">::</text><text class="tok" x="405" y="280" style="animation-duration:14s;animation-delay:-8.5s">$this</text><text class="tok" x="478" y="280" style="animation-duration:9s;animation-delay:-10.2s">impl</text><text class="tok" x="551" y="280" style="animation-duration:10s;animation-delay:-11.9s">use</text><text class="tok" x="624" y="280" style="animation-duration:11s;animation-delay:-13.6s">#[test]</text><text class="tok" x="697" y="280" style="animation-duration:12s;animation-delay:-15.299999999999999s">=&gt;</text><text class="tok" x="770" y="280" style="animation-duration:13s;animation-delay:-17.0s">@inertia</text><text class="tok" x="843" y="280" style="animation-duration:14s;animation-delay:-18.7s">artisan</text>
+  </g>
+  <g class="fade">
+    <text x="60" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#8b95b5">// hello, world</text>
+    <text x="60" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#e6edf3">Hi, I'm <tspan fill="url(#name)">Sandy Luis Balbuena</tspan></text>
+    <text class="wave" x="615" y="112" font-size="38">👋</text>
+  </g>
+  <text x="60" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" fill="#34d399">❯</text>
+  
+  <g opacity="0">
+    <animate attributeName="opacity" values="1;0" keyTimes="0;0.2000" calcMode="discrete" dur="16.0s" begin="0.0s" repeatCount="indefinite"/>
+    <clipPath id="r0"><rect x="92" y="142" height="36" width="0">
+      <animate attributeName="width" values="0;371;371;0;0" keyTimes="0;0.0813;0.1688;0.1938;1" dur="16.0s" begin="0.0s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <text x="92" y="168" clip-path="url(#r0)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" fill="#FF2D20">Full-stack Laravel developer</text>
+    <rect class="cur" x="92" y="148" width="11" height="24" fill="#FF2D20">
+      <animate attributeName="x" values="92;466;466;92;92" keyTimes="0;0.0813;0.1688;0.1938;1" dur="16.0s" begin="0.0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="1;0" keyTimes="0;0.2000" calcMode="discrete" dur="16.0s" begin="3.2s" repeatCount="indefinite"/>
+    <clipPath id="r1"><rect x="92" y="142" height="36" width="0">
+      <animate attributeName="width" values="0;450;450;0;0" keyTimes="0;0.0813;0.1688;0.1938;1" dur="16.0s" begin="3.2s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <text x="92" y="168" clip-path="url(#r1)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" fill="#a78bfa">Shipping SSO across 7 Laravel apps</text>
+    <rect class="cur" x="92" y="148" width="11" height="24" fill="#a78bfa">
+      <animate attributeName="x" values="92;545;545;92;92" keyTimes="0;0.0813;0.1688;0.1938;1" dur="16.0s" begin="3.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="1;0" keyTimes="0;0.2000" calcMode="discrete" dur="16.0s" begin="6.4s" repeatCount="indefinite"/>
+    <clipPath id="r2"><rect x="92" y="142" height="36" width="0">
+      <animate attributeName="width" values="0;424;424;0;0" keyTimes="0;0.0813;0.1688;0.1938;1" dur="16.0s" begin="6.4s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <text x="92" y="168" clip-path="url(#r2)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" fill="#61DAFB">React 19 · Svelte 5 · Inertia v3</text>
+    <rect class="cur" x="92" y="148" width="11" height="24" fill="#61DAFB">
+      <animate attributeName="x" values="92;519;519;92;92" keyTimes="0;0.0813;0.1688;0.1938;1" dur="16.0s" begin="6.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="1;0" keyTimes="0;0.2000" calcMode="discrete" dur="16.0s" begin="9.6s" repeatCount="indefinite"/>
+    <clipPath id="r3"><rect x="92" y="142" height="36" width="0">
+      <animate attributeName="width" values="0;437;437;0;0" keyTimes="0;0.0813;0.1688;0.1938;1" dur="16.0s" begin="9.6s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <text x="92" y="168" clip-path="url(#r3)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" fill="#34d399">Wiring AI in with Ollama + Claude</text>
+    <rect class="cur" x="92" y="148" width="11" height="24" fill="#34d399">
+      <animate attributeName="x" values="92;532;532;92;92" keyTimes="0;0.0813;0.1688;0.1938;1" dur="16.0s" begin="9.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="1;0" keyTimes="0;0.2000" calcMode="discrete" dur="16.0s" begin="12.8s" repeatCount="indefinite"/>
+    <clipPath id="r4"><rect x="92" y="142" height="36" width="0">
+      <animate attributeName="width" values="0;464;464;0;0" keyTimes="0;0.0813;0.1688;0.1938;1" dur="16.0s" begin="12.8s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <text x="92" y="168" clip-path="url(#r4)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" fill="#DEA584">Learning Rust, one borrow at a time</text>
+    <rect class="cur" x="92" y="148" width="11" height="24" fill="#DEA584">
+      <animate attributeName="x" values="92;559;559;92;92" keyTimes="0;0.0813;0.1688;0.1938;1" dur="16.0s" begin="12.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g class="fade" style="animation-delay:.6s">
+    <text x="60" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#8b95b5">PHP · Laravel · Inertia · React · Svelte · TypeScript · Tailwind · Postgres · Rust · AI</text>
+  </g>
+</svg>
