@@ -1,0 +1,42 @@
+name: Update stats SVG
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/stats.py, .github/workflows/stats.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate assets/stats.svg
+        id: gen
+        env:
+          # STATS_TOKEN: a personal access token that can read your private repos.
+          # The built-in GITHUB_TOKEN can't see them, so without it the card is left as is.
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN }}
+          STATS_INCLUDE_PRIVATE: "1"
+        run: |
+          if [ -z "$GITHUB_TOKEN" ]; then
+            echo "::warning::STATS_TOKEN secret is not set; skipping so the private-repo stats aren't overwritten."
+            exit 0
+          fi
+          python3 scripts/stats.py "${{ github.repository_owner }}" assets/stats.svg
+          echo "built=true" >> "$GITHUB_OUTPUT"
+      - name: Commit if changed
+        if: steps.gen.outputs.built == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats.svg
+          git diff --cached --quiet || (git commit -m "chore: update stats.svg" && git push)

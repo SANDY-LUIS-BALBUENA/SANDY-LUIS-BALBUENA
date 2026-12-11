@@ -43,8 +43,11 @@ A family of independent Laravel apps that share **one identity**: log in once on
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SANDY-LUIS-BALBUENA&show_icons=true&hide_border=true&bg_color=0b1020&title_color=FF2D20&icon_color=61DAFB&text_color=e6edf3" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SANDY-LUIS-BALBUENA&layout=compact&hide_border=true&bg_color=0b1020&title_color=FF2D20&text_color=e6edf3" alt="Top languages" />
+  <img src="./assets/stats.svg" alt="GitHub stats and top languages" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SANDY-LUIS-BALBUENA&hide_border=true&background=0b1020&ring=FF2D20&fire=FF3E00&currStreakLabel=61DAFB&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b95b5&stroke=30363d" alt="GitHub streak" width="100%" />
 </p>
 
 <p align="center">
